@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">مستنسخ التطبيقات</string>
+    <color name="accent">#0B7A6B</color>
+    <color name="bg">#F5F7F6</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text">#17211F</color>
+    <color name="sub">#5A6865</color>
+    <bool name="light_bars">true</bool>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+    </style>
+    <string name="no_space">المساحة الفارغة في الهاتف لا تكفي</string>
+</resources>

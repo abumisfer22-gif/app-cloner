@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <permission android:name="com.sample.target.SECRET" android:protectionLevel="signature" />
+    <permission android:name="other.prefix.PERM" />
+    <uses-permission android:name="com.sample.target.SECRET" />
+    <application android:label="@string/name" android:name=".App" android:taskAffinity="com.sample.target">
+        <activity android:name=".Main" android:exported="true" android:label="@string/name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <provider android:name=".Prov" android:authorities="com.sample.target.files;fixed.authority" android:exported="false" android:readPermission="com.sample.target.SECRET" />
+        <provider android:name=".Prov2" android:authorities="@string/auth" android:exported="false" />
+    </application>
+</manifest>

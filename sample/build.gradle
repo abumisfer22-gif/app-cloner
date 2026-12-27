@@ -1,0 +1,8 @@
+// تطبيق اختبار فقط: يستخدم أسماء نسبية وموفّر محتوى وإذنًا خاصًا للتحقق من الاستنساخ
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.sample.target'
+    compileSdk 35
+    defaultConfig { applicationId 'com.sample.target'; minSdk 26; targetSdk 35; versionCode 1; versionName '1.0' }
+    compileOptions { sourceCompatibility 17; targetCompatibility 17 }
+}
